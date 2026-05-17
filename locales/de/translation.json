@@ -1,54 +1,54 @@
 {
   "meta": {
-    "appName": ""
+    "appName": "Feiertagscheck"
   },
   "page": {
-    "eyebrow": "",
-    "headerTitle": "",
-    "title": "",
-    "subtitle": "",
-    "todayHint": "",
-    "countryLabel": "",
-    "countryHint": "",
-    "languageLabel": "",
-    "loadingTitle": "",
-    "loadingBody": "",
-    "dataSourceNote": "",
-    "footerPromo": ""
+    "eyebrow": "Suche nach Feiertagen",
+    "headerTitle": "Ist heute Feiertag?",
+    "title": "Ist heute ein Feiertag?",
+    "subtitle": "Wähle ein Land aus, und die Seite vergleicht das lokale Datum deines Browsers mit dem offiziellen Feiertagskalender.",
+    "todayHint": "Diese Seite verwendet das lokale Datum deines Browsers für „heute“.",
+    "countryLabel": "Feiertagsland",
+    "countryHint": "Das Standardland wird anhand deiner Browsersprache geschätzt, du kannst es aber jederzeit ändern.",
+    "languageLabel": "Sprache",
+    "loadingTitle": "Kalender wird geöffnet...",
+    "loadingBody": "Die offizielle Feiertagsliste für heute wird geprüft.",
+    "dataSourceNote": "Die Feiertagsdaten werden von Nager.Date bereitgestellt.",
+    "footerPromo": "Feiertage, lokalisiert in {{languageCount}} Sprachen mit {{yesglot}}. Auch für deine App? {{github}}."
   },
   "results": {
-    "holidayTitle": "",
-    "holidayBody": "",
-    "regularTitle": "",
-    "regularBody": "",
-    "selectedDateLabel": "",
-    "holidayNameLabel": "",
-    "englishNameLabel": "",
-    "typeLabel": "",
-    "nextHolidayLabel": "",
-    "countdownLabel": "",
-    "countryLabel": "",
-    "sourceLabel": "",
-    "daysUntil_one": "",
-    "daysUntil_other": "",
-    "errorTitle": "",
-    "errorBody": ""
+    "holidayTitle": "🎉 Heute ist ein Feiertag",
+    "holidayBody": "{{holidayName}} steht heute in {{countryName}} im Kalender.",
+    "regularTitle": "Heute ist kein Feiertag",
+    "regularBody": "Für {{countryName}} ist heute kein Feiertag eingetragen.",
+    "selectedDateLabel": "Heutiges Datum",
+    "holidayNameLabel": "Feiertagsname",
+    "englishNameLabel": "Englischer Name",
+    "typeLabel": "Feiertagstyp",
+    "nextHolidayLabel": "Nächster Feiertag",
+    "countdownLabel": "Countdown",
+    "countryLabel": "Land",
+    "sourceLabel": "Datenquelle",
+    "daysUntil_one": "in {{count}} Tag",
+    "daysUntil_other": "in {{count}} Tagen",
+    "errorTitle": "Feiertagscheck nicht verfügbar",
+    "errorBody": "Der Feiertagsdienst hat nicht rechtzeitig geantwortet. Bitte versuche es gleich noch einmal."
   },
   "badges": {
-    "holiday": "",
-    "regular": ""
+    "holiday": "Feiertag",
+    "regular": "Normaler Tag"
   },
   "types": {
-    "Public": "",
-    "Bank": "",
-    "School": "",
-    "Authorities": "",
-    "Optional": "",
-    "Observance": ""
+    "Public": "Gesetzlich",
+    "Bank": "Bank",
+    "School": "Schule",
+    "Authorities": "Behörden",
+    "Optional": "Optional",
+    "Observance": "Gedenktag"
   },
   "errors": {
-    "countryUnsupported": "",
-    "dateInvalid": "",
-    "upstreamUnavailable": ""
+    "countryUnsupported": "Der Ländercode {{country}} wird von dieser Demo nicht unterstützt.",
+    "dateInvalid": "Verwende ein gültiges Datum im Format JJJJ-MM-TT.",
+    "upstreamUnavailable": "Der Feiertagsdienst ist derzeit nicht verfügbar."
   }
 }

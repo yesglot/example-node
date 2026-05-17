@@ -1,54 +1,54 @@
 {
   "meta": {
-    "appName": ""
+    "appName": "Feestdagcheck"
   },
   "page": {
-    "eyebrow": "",
-    "headerTitle": "",
-    "title": "",
-    "subtitle": "",
-    "todayHint": "",
-    "countryLabel": "",
-    "countryHint": "",
-    "languageLabel": "",
-    "loadingTitle": "",
-    "loadingBody": "",
-    "dataSourceNote": "",
-    "footerPromo": ""
+    "eyebrow": "Publieke feestdagen opzoeken",
+    "headerTitle": "Is het vandaag een feestdag?",
+    "title": "Is het vandaag een feestdag?",
+    "subtitle": "Kies een land en de pagina vergelijkt de lokale datum van je browser met de officiële kalender van publieke feestdagen.",
+    "todayHint": "Deze pagina gebruikt de lokale datum van je browser voor ‘vandaag’.",
+    "countryLabel": "Feestdagenland",
+    "countryHint": "Het standaardland wordt geschat op basis van je browsertaal, maar je kunt dit altijd aanpassen.",
+    "languageLabel": "Taal",
+    "loadingTitle": "Kalender openen...",
+    "loadingBody": "De officiële feestdagenlijst voor vandaag wordt gecontroleerd.",
+    "dataSourceNote": "Feestdaggegevens worden geleverd door Nager.Date.",
+    "footerPromo": "Publieke feestdagen, gelokaliseerd in {{languageCount}} talen met {{yesglot}}. Wil je hetzelfde voor je app? {{github}}."
   },
   "results": {
-    "holidayTitle": "",
-    "holidayBody": "",
-    "regularTitle": "",
-    "regularBody": "",
-    "selectedDateLabel": "",
-    "holidayNameLabel": "",
-    "englishNameLabel": "",
-    "typeLabel": "",
-    "nextHolidayLabel": "",
-    "countdownLabel": "",
-    "countryLabel": "",
-    "sourceLabel": "",
-    "daysUntil_one": "",
-    "daysUntil_other": "",
-    "errorTitle": "",
-    "errorBody": ""
+    "holidayTitle": "🎉 Vandaag is het een publieke feestdag",
+    "holidayBody": "{{holidayName}} staat vandaag op de kalender in {{countryName}}.",
+    "regularTitle": "Vandaag is het geen publieke feestdag",
+    "regularBody": "Voor {{countryName}} staat vandaag geen publieke feestdag vermeld.",
+    "selectedDateLabel": "Datum van vandaag",
+    "holidayNameLabel": "Naam feestdag",
+    "englishNameLabel": "Engelse naam",
+    "typeLabel": "Type feestdag",
+    "nextHolidayLabel": "Volgende feestdag",
+    "countdownLabel": "Aftellen",
+    "countryLabel": "Land",
+    "sourceLabel": "Gegevensbron",
+    "daysUntil_one": "over {{count}} dag",
+    "daysUntil_other": "over {{count}} dagen",
+    "errorTitle": "Feestdagcheck niet beschikbaar",
+    "errorBody": "De feestdagendienst reageerde niet op tijd. Probeer het zo opnieuw."
   },
   "badges": {
-    "holiday": "",
-    "regular": ""
+    "holiday": "Feestdag",
+    "regular": "Gewone dag"
   },
   "types": {
-    "Public": "",
-    "Bank": "",
-    "School": "",
-    "Authorities": "",
-    "Optional": "",
-    "Observance": ""
+    "Public": "Publiek",
+    "Bank": "Bank",
+    "School": "School",
+    "Authorities": "Overheid",
+    "Optional": "Optioneel",
+    "Observance": "Herdenking"
   },
   "errors": {
-    "countryUnsupported": "",
-    "dateInvalid": "",
-    "upstreamUnavailable": ""
+    "countryUnsupported": "De landcode {{country}} wordt niet ondersteund in deze demo.",
+    "dateInvalid": "Gebruik een geldige datum in de notatie JJJJ-MM-DD.",
+    "upstreamUnavailable": "De feestdagendienst is momenteel niet beschikbaar."
   }
 }
