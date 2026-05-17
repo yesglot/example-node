@@ -1,0 +1,41 @@
+# https://github.com/yesglot/yesglot.toml
+[yesglot]
+version = 1
+
+[project]
+id = "019e3846-0ec7-7772-9233-844599ebcca9"
+technology = "node/i18next"
+tracked_branch = "main"
+custom_prompt = "This project is a small Node.js + i18next holiday-check app.
+
+Translate the UI copy naturally for the target language, but keep it short, clear, and product-ready. The tone should feel friendly, neutral, and concise.
+
+Important rules:
+- Preserve placeholders exactly as written, including {{languageCount}}, {{yesglot}}, {{github}}, {{holidayName}}, {{countryName}}, {{count}}, and {{country}}.
+- Preserve any HTML or links passed through placeholders. Do not translate yesglot.com, GitHub, or Nager.Date.
+- Keep labels and badges compact because they appear in small UI components.
+- Keep error messages calm and straightforward.
+- Keep the celebratory emoji in the holiday title.
+- The selected country and the UI language are independent. Do not assume the country matches the language of the interface.
+- Treat interpolated values like {{holidayName}} and {{countryName}} as already formatted display values.
+- Keep pluralized countdown strings natural and short."
+
+[source_language]
+tag = "en"
+path = "locales/en/translation.json"
+
+[[target_language]]
+tag = "fr"
+path = "locales/fr/translation.json"
+
+[[target_language]]
+tag = "de"
+path = "locales/de/translation.json"
+
+[[target_language]]
+tag = "nl"
+path = "locales/nl/translation.json"
+
+[[target_language]]
+tag = "tr"
+path = "locales/tr/translation.json"
