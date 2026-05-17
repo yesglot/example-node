@@ -1,54 +1,54 @@
 {
   "meta": {
-    "appName": ""
+    "appName": "Tatil Kontrolü"
   },
   "page": {
-    "eyebrow": "",
-    "headerTitle": "",
-    "title": "",
-    "subtitle": "",
-    "todayHint": "",
-    "countryLabel": "",
-    "countryHint": "",
-    "languageLabel": "",
-    "loadingTitle": "",
-    "loadingBody": "",
-    "dataSourceNote": "",
-    "footerPromo": ""
+    "eyebrow": "Resmî Tatil Sorgulama",
+    "headerTitle": "Bugün tatil mi?",
+    "title": "Bugün tatil mi?",
+    "subtitle": "Bir ülke seçin; sayfa tarayıcınızın yerel tarihini resmî tatil takvimiyle karşılaştırsın.",
+    "todayHint": "Bu sayfa “bugün” için tarayıcınızın yerel tarihini kullanır.",
+    "countryLabel": "Tatil ülkesi",
+    "countryHint": "Varsayılan ülke tarayıcı dilinize göre tahmin edilir, ama bunu istediğiniz zaman değiştirebilirsiniz.",
+    "languageLabel": "Dil",
+    "loadingTitle": "Takvim açılıyor...",
+    "loadingBody": "Bugün için resmî tatil listesi kontrol ediliyor.",
+    "dataSourceNote": "Tatil verileri Nager.Date tarafından sağlanır.",
+    "footerPromo": "Resmî tatiller, {{yesglot}} ile {{languageCount}} dilde yerelleştirildi. Uygulamanız için de aynısını mı istiyorsunuz? {{github}}."
   },
   "results": {
-    "holidayTitle": "",
-    "holidayBody": "",
-    "regularTitle": "",
-    "regularBody": "",
-    "selectedDateLabel": "",
-    "holidayNameLabel": "",
-    "englishNameLabel": "",
-    "typeLabel": "",
-    "nextHolidayLabel": "",
-    "countdownLabel": "",
-    "countryLabel": "",
-    "sourceLabel": "",
-    "daysUntil_one": "",
-    "daysUntil_other": "",
-    "errorTitle": "",
-    "errorBody": ""
+    "holidayTitle": "🎉 Bugün resmî tatil",
+    "holidayBody": "{{holidayName}}, bugün {{countryName}} takviminde yer alıyor.",
+    "regularTitle": "Bugün resmî tatil değil",
+    "regularBody": "Bugün {{countryName}} için listelenmiş bir resmî tatil yok.",
+    "selectedDateLabel": "Bugünün tarihi",
+    "holidayNameLabel": "Tatil adı",
+    "englishNameLabel": "İngilizce adı",
+    "typeLabel": "Tatil türü",
+    "nextHolidayLabel": "Sonraki tatil",
+    "countdownLabel": "Geri sayım",
+    "countryLabel": "Ülke",
+    "sourceLabel": "Veri kaynağı",
+    "daysUntil_one": "{{count}} gün sonra",
+    "daysUntil_other": "{{count}} gün sonra",
+    "errorTitle": "Tatil kontrolü kullanılamıyor",
+    "errorBody": "Resmî tatil hizmeti zamanında yanıt vermedi. Lütfen birazdan tekrar deneyin."
   },
   "badges": {
-    "holiday": "",
-    "regular": ""
+    "holiday": "Tatil",
+    "regular": "Normal gün"
   },
   "types": {
-    "Public": "",
-    "Bank": "",
-    "School": "",
-    "Authorities": "",
-    "Optional": "",
-    "Observance": ""
+    "Public": "Resmî",
+    "Bank": "Banka",
+    "School": "Okul",
+    "Authorities": "Resmî kurumlar",
+    "Optional": "İsteğe bağlı",
+    "Observance": "Anma günü"
   },
   "errors": {
-    "countryUnsupported": "",
-    "dateInvalid": "",
-    "upstreamUnavailable": ""
+    "countryUnsupported": "{{country}} ülke kodu bu demo tarafından desteklenmiyor.",
+    "dateInvalid": "YYYY-MM-DD biçiminde geçerli bir tarih kullanın.",
+    "upstreamUnavailable": "Tatil hizmeti şu anda kullanılamıyor."
   }
 }

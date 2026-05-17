@@ -1,54 +1,54 @@
 {
   "meta": {
-    "appName": ""
+    "appName": "Vérif jours fériés"
   },
   "page": {
-    "eyebrow": "",
-    "headerTitle": "",
-    "title": "",
-    "subtitle": "",
-    "todayHint": "",
-    "countryLabel": "",
-    "countryHint": "",
-    "languageLabel": "",
-    "loadingTitle": "",
-    "loadingBody": "",
-    "dataSourceNote": "",
-    "footerPromo": ""
+    "eyebrow": "Recherche de jours fériés",
+    "headerTitle": "Aujourd’hui est férié ?",
+    "title": "Aujourd’hui est-il férié ?",
+    "subtitle": "Choisissez un pays et la page comparera la date locale de votre navigateur avec le calendrier officiel des jours fériés.",
+    "todayHint": "Cette page utilise la date locale de votre navigateur pour « aujourd’hui ».",
+    "countryLabel": "Pays des jours fériés",
+    "countryHint": "Le pays par défaut est déduit de la langue de votre navigateur, mais vous pouvez le changer à tout moment.",
+    "languageLabel": "Langue",
+    "loadingTitle": "Ouverture du calendrier...",
+    "loadingBody": "Vérification de la liste officielle des jours fériés pour aujourd’hui.",
+    "dataSourceNote": "Les données sur les jours fériés sont fournies par Nager.Date.",
+    "footerPromo": "Jours fériés localisés en {{languageCount}} langues avec {{yesglot}}. Vous voulez la même chose pour votre app ? {{github}}."
   },
   "results": {
-    "holidayTitle": "",
-    "holidayBody": "",
-    "regularTitle": "",
-    "regularBody": "",
-    "selectedDateLabel": "",
-    "holidayNameLabel": "",
-    "englishNameLabel": "",
-    "typeLabel": "",
-    "nextHolidayLabel": "",
-    "countdownLabel": "",
-    "countryLabel": "",
-    "sourceLabel": "",
-    "daysUntil_one": "",
-    "daysUntil_other": "",
-    "errorTitle": "",
-    "errorBody": ""
+    "holidayTitle": "🎉 Aujourd’hui est un jour férié",
+    "holidayBody": "{{holidayName}} figure au calendrier en {{countryName}} aujourd’hui.",
+    "regularTitle": "Aujourd’hui n’est pas férié",
+    "regularBody": "Aucun jour férié n’est indiqué pour {{countryName}} aujourd’hui.",
+    "selectedDateLabel": "Date du jour",
+    "holidayNameLabel": "Nom du jour férié",
+    "englishNameLabel": "Nom anglais",
+    "typeLabel": "Type de jour férié",
+    "nextHolidayLabel": "Prochain jour férié",
+    "countdownLabel": "Compte à rebours",
+    "countryLabel": "Pays",
+    "sourceLabel": "Source des données",
+    "daysUntil_one": "dans {{count}} jour",
+    "daysUntil_other": "dans {{count}} jours",
+    "errorTitle": "Vérification indisponible",
+    "errorBody": "Le service des jours fériés n’a pas répondu à temps. Veuillez réessayer dans un instant."
   },
   "badges": {
-    "holiday": "",
-    "regular": ""
+    "holiday": "Jour férié",
+    "regular": "Jour normal"
   },
   "types": {
-    "Public": "",
-    "Bank": "",
-    "School": "",
-    "Authorities": "",
-    "Optional": "",
-    "Observance": ""
+    "Public": "Public",
+    "Bank": "Bancaire",
+    "School": "Scolaire",
+    "Authorities": "Administrations",
+    "Optional": "Optionnel",
+    "Observance": "Commémoration"
   },
   "errors": {
-    "countryUnsupported": "",
-    "dateInvalid": "",
-    "upstreamUnavailable": ""
+    "countryUnsupported": "Le code pays {{country}} n’est pas pris en charge par cette démo.",
+    "dateInvalid": "Utilisez une date valide au format AAAA-MM-JJ.",
+    "upstreamUnavailable": "Le service des jours fériés est indisponible pour le moment."
   }
 }
