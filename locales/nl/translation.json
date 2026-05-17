@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "appName": ""
+  },
+  "page": {
+    "eyebrow": "",
+    "headerTitle": "",
+    "title": "",
+    "subtitle": "",
+    "todayHint": "",
+    "countryLabel": "",
+    "countryHint": "",
+    "languageLabel": "",
+    "loadingTitle": "",
+    "loadingBody": "",
+    "dataSourceNote": "",
+    "footerPromo": ""
+  },
+  "results": {
+    "holidayTitle": "",
+    "holidayBody": "",
+    "regularTitle": "",
+    "regularBody": "",
+    "selectedDateLabel": "",
+    "holidayNameLabel": "",
+    "englishNameLabel": "",
+    "typeLabel": "",
+    "nextHolidayLabel": "",
+    "countdownLabel": "",
+    "countryLabel": "",
+    "sourceLabel": "",
+    "daysUntil_one": "",
+    "daysUntil_other": "",
+    "errorTitle": "",
+    "errorBody": ""
+  },
+  "badges": {
+    "holiday": "",
+    "regular": ""
+  },
+  "types": {
+    "Public": "",
+    "Bank": "",
+    "School": "",
+    "Authorities": "",
+    "Optional": "",
+    "Observance": ""
+  },
+  "errors": {
+    "countryUnsupported": "",
+    "dateInvalid": "",
+    "upstreamUnavailable": ""
+  }
+}

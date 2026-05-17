@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "appName": "Holiday Check"
+  },
+  "page": {
+    "eyebrow": "Public Holiday Lookup",
+    "headerTitle": "Is today holiday?",
+    "title": "Is today a holiday?",
+    "subtitle": "Pick a country and the page will compare your browser's local date with the official public holiday calendar.",
+    "todayHint": "This page uses your browser's local date for “today.”",
+    "countryLabel": "Holiday country",
+    "countryHint": "The default country is guessed from your browser language, but you can override it any time.",
+    "languageLabel": "Language",
+    "loadingTitle": "Opening the calendar...",
+    "loadingBody": "Checking the official holiday list for today.",
+    "dataSourceNote": "Holiday data is provided by Nager.Date.",
+    "footerPromo": "Public holidays, localized in {{languageCount}} languages with {{yesglot}}. Want the same for your app? {{github}}."
+  },
+  "results": {
+    "holidayTitle": "🎉 Today is a public holiday",
+    "holidayBody": "{{holidayName}} is on the calendar in {{countryName}} today.",
+    "regularTitle": "Today is not a public holiday",
+    "regularBody": "No public holiday is listed for {{countryName}} today.",
+    "selectedDateLabel": "Today's date",
+    "holidayNameLabel": "Holiday name",
+    "englishNameLabel": "English name",
+    "typeLabel": "Holiday type",
+    "nextHolidayLabel": "Next holiday",
+    "countdownLabel": "Countdown",
+    "countryLabel": "Country",
+    "sourceLabel": "Data source",
+    "daysUntil_one": "in {{count}} day",
+    "daysUntil_other": "in {{count}} days",
+    "errorTitle": "Holiday check unavailable",
+    "errorBody": "The public holiday service did not answer in time. Please try again in a moment."
+  },
+  "badges": {
+    "holiday": "Holiday",
+    "regular": "Regular day"
+  },
+  "types": {
+    "Public": "Public",
+    "Bank": "Bank",
+    "School": "School",
+    "Authorities": "Authorities",
+    "Optional": "Optional",
+    "Observance": "Observance"
+  },
+  "errors": {
+    "countryUnsupported": "The country code {{country}} is not supported by this demo.",
+    "dateInvalid": "Use a valid date in YYYY-MM-DD format.",
+    "upstreamUnavailable": "The holiday service is unavailable right now."
+  }
+}

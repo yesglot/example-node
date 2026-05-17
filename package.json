@@ -1,0 +1,29 @@
+{
+  "name": "holiday-check",
+  "version": "1.0.0",
+  "description": "A tiny Express + i18next demo for showing Yesglot on a Node.js app.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i src/styles.css -o public/output.css",
+    "dev": "node --watch src/server.js",
+    "dev:css": "npx @tailwindcss/cli -i src/styles.css -o public/output.css --watch",
+    "predev": "npm run build:css",
+    "prestart": "npm run build:css",
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "i18next": "^26.2.0",
+    "i18next-fs-backend": "^2.6.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.0",
+    "daisyui": "^5.5.19",
+    "tailwindcss": "^4.3.0"
+  }
+}
