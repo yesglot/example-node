@@ -6,7 +6,7 @@ version = 1
 id = "019e3846-0ec7-7772-9233-844599ebcca9"
 technology = "node/i18next"
 tracked_branch = "main"
-custom_prompt = "This project is a small Node.js + i18next holiday-check app.
+custom_prompt = """This project is a small Node.js + i18next holiday-check app.
 
 Translate the UI copy naturally for the target language, but keep it short, clear, and product-ready. The tone should feel friendly, neutral, and concise.
 
@@ -18,7 +18,7 @@ Important rules:
 - Keep the celebratory emoji in the holiday title.
 - The selected country and the UI language are independent. Do not assume the country matches the language of the interface.
 - Treat interpolated values like {{holidayName}} and {{countryName}} as already formatted display values.
-- Keep pluralized countdown strings natural and short."
+- Keep pluralized countdown strings natural and short."""
 
 [source_language]
 tag = "en"
