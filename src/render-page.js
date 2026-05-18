@@ -5,7 +5,7 @@ import {
 } from "./config.js";
 
 const YESGLOT_URL = "https://yesglot.com";
-const REPOSITORY_URL = "https://github.com/efe/yesglot-nodejs-example";
+const REPOSITORY_URL = "https://github.com/yesglot/yesglot-nodejs-example";
 
 function escapeHtml(value) {
   return String(value)
